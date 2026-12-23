@@ -7,23 +7,21 @@ import Layout from '@/layouts/Layout.astro'
 ---
 
 <Layout>
-    <Navbar />
-	<Landing />
-	<Experience />
-	<Footer />
+  <Navbar />
+  <Landing />
+  <Experience />
+  <Footer />
 </Layout>
 
 <script>
-	const header = document.querySelector<HTMLElement>('header[data-scrolled]')
-	if (header) {
-		let frameId = 0
-		const onScroll = () => {
-			cancelAnimationFrame(frameId)
-			frameId = requestAnimationFrame(() =>
-			  header.dataset.scrolled = String(window.scrollY > 0)
-			)
-		}
-		onScroll()
-		window.addEventListener('scroll', onScroll, { passive: true })
-	}
+  const header = document.querySelector<HTMLElement>('header[data-scrolled]')
+  if (header) {
+    let frameId = 0
+    const onScroll = () => {
+      cancelAnimationFrame(frameId)
+      frameId = requestAnimationFrame(() => (header.dataset.scrolled = String(window.scrollY > 0)))
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+  }
 </script>

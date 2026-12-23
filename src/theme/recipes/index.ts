@@ -1,19 +1,19 @@
-import { text } from './text'
-import { heading } from './heading'
+import { absoluteCenter } from './absolute-center'
 import { badge } from './badge'
+import { button } from './button'
+import { group } from './group'
+import { heading } from './heading'
 import { link } from './link'
 import { spinner } from './spinner'
-import { absoluteCenter } from './absolute-center'
-import { group } from './group'
-import { button } from './button'
+import { text } from './text'
 export const recipes = {
-	button,
-	group,
-	absoluteCenter,
-	spinner,
-	link,
-	badge,
-	heading,
-	text,
+  button,
+  group,
+  absoluteCenter,
+  spinner,
+  link,
+  badge,
+  heading,
+  text,
 }
 export const slotRecipes = {}

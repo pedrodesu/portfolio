@@ -1,5 +1,5 @@
 export const SHORT =
-	'Self-taught software engineer with over a decade of experience across the entire stack, specialized in low-level code, API architecture, and front-end engineering. Driven by a craftsmanship mindset, open-source principles, and high-performance design.'
+  'Self-taught software engineer with over a decade of experience across the entire stack, specialized in low-level code, API architecture, and front-end engineering. Driven by a craftsmanship mindset, open-source principles, and high-performance design.'
 
 export const LONG = `I'm a self-taught engineer with over a decade of hands-on development,
 				built on a foundation of lifelong curiosity. My expertise spans the

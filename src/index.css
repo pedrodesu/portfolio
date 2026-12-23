@@ -1,12 +1,12 @@
 @layer reset, base, tokens, recipes, utilities;
 
 @media print {
-    @page {
-        size: A4;
-        margin: 0;
-    }
+  @page {
+    size: A4;
+    margin: 0;
+  }
 
-	html {
-		font-size: 95%;
-	}
+  html {
+    font-size: 95%;
+  }
 }

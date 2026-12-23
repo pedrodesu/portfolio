@@ -1,4 +1,5 @@
 import { defineConfig } from '@pandacss/dev'
+
 import { animationStyles } from '@/theme/animation-styles'
 import { green } from '@/theme/colors/green'
 import { red } from '@/theme/colors/red'
@@ -17,110 +18,107 @@ import { shadows } from '@/theme/tokens/shadows'
 import { zIndex } from '@/theme/tokens/z-index'
 
 export default defineConfig({
-	presets: ['@pandacss/preset-base', '@pandacss/preset-panda'],
-	outdir: 'node_modules/.panda/styled-system',
-	preflight: true,
-	include: ['./src/**/*.{js,jsx,ts,tsx,astro}'],
-	exclude: [],
-	jsxFramework: 'solid',
+  presets: ['@pandacss/preset-base', '@pandacss/preset-panda'],
+  outdir: 'node_modules/.panda/styled-system',
+  preflight: true,
+  include: ['./src/**/*.{js,jsx,ts,tsx,astro}'],
+  exclude: [],
+  jsxFramework: 'solid',
 
-	theme: {
-		extend: {
-			animationStyles,
-			recipes,
-			slotRecipes,
-			keyframes,
-			layerStyles,
-			textStyles,
+  theme: {
+    extend: {
+      animationStyles,
+      recipes,
+      slotRecipes,
+      keyframes,
+      layerStyles,
+      textStyles,
 
-			tokens: {
-				colors,
-				durations,
-				fonts,
-				zIndex,
-			},
+      tokens: {
+        colors,
+        durations,
+        fonts,
+        zIndex,
+      },
 
-			semanticTokens: {
-				colors: {
-					bg: {
-						value: { _light: '{colors.gray.1}', _dark: '{colors.gray.1}' },
-					},
+      semanticTokens: {
+        colors: {
+          bg: {
+            value: { _light: '{colors.gray.1}', _dark: '{colors.gray.1}' },
+          },
 
-					fg: {
-						default: {
-							value: {
-								_light: '{colors.gray.12}',
-								_dark: '{colors.gray.12}',
-							},
-						},
+          fg: {
+            default: {
+              value: {
+                _light: '{colors.gray.12}',
+                _dark: '{colors.gray.12}',
+              },
+            },
 
-						muted: {
-							value: {
-								_light: '{colors.gray.11}',
-								_dark: '{colors.gray.11}',
-							},
-						},
+            muted: {
+              value: {
+                _light: '{colors.gray.11}',
+                _dark: '{colors.gray.11}',
+              },
+            },
 
-						subtle: {
-							value: {
-								_light: '{colors.gray.10}',
-								_dark: '{colors.gray.10}',
-							},
-						},
-					},
+            subtle: {
+              value: {
+                _light: '{colors.gray.10}',
+                _dark: '{colors.gray.10}',
+              },
+            },
+          },
 
-					border: {
-						value: {
-							_light: '{colors.gray.2}',
-							_dark: '{colors.gray.2}',
-						},
-					},
+          border: {
+            value: {
+              _light: '{colors.gray.2}',
+              _dark: '{colors.gray.2}',
+            },
+          },
 
-					error: {
-						value: {
-							_light: '{colors.red.9}',
-							_dark: '{colors.red.9}',
-						},
-					},
+          error: {
+            value: {
+              _light: '{colors.red.9}',
+              _dark: '{colors.red.9}',
+            },
+          },
 
-					gray: slate,
-					red,
-					green,
-				},
+          gray: slate,
+          red,
+          green,
+        },
 
-				shadows,
+        shadows,
 
-				radii,
-			},
-		},
-	},
+        radii,
+      },
+    },
+  },
 
-	patterns: {
-		extend: {
-			container: {
-				defaultValues: {
-					maxWidth: 'full',
-					paddingX: { base: 8, sm: 20, lg: 28 },
-				},
-			},
-		},
-	},
+  patterns: {
+    extend: {
+      container: {
+        defaultValues: {
+          maxWidth: 'full',
+          paddingX: { base: 8, sm: 20, lg: 28 },
+        },
+      },
+    },
+  },
 
-	globalCss,
-	conditions,
+  globalCss,
+  conditions,
 
-	plugins: [
-		{
-			name: 'Remove Panda Preset Colors',
-			hooks: {
-				'preset:resolved': ({ utils, preset, name }) =>
-					name === '@pandacss/preset-panda'
-						? utils.omit(preset, [
-								'theme.tokens.colors',
-								'theme.semanticTokens.colors',
-							])
-						: preset,
-			},
-		},
-	],
+  plugins: [
+    {
+      name: 'Remove Panda Preset Colors',
+      hooks: {
+        'preset:resolved': ({ utils, preset, name }) =>
+          name === '@pandacss/preset-panda'
+            ? utils.omit(preset, ['theme.tokens.colors', 'theme.semanticTokens.colors'])
+            : preset,
+      },
+    },
+  ],
 })
