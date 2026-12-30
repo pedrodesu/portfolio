@@ -22,24 +22,24 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@ark-ui/solid": "^5.40.1",
+    "@ark-ui/solid": "^5.40.3",
     "@astrojs/solid-js": "^7.1.6",
     "@astrojs/vercel": "^11.0.22",
-    "@sparticuz/chromium": "^158.0.0",
+    "@sparticuz/chromium": "^158.0.1",
     "@vercel/analytics": "^2.0.1",
-    "astro": "^7.4.13",
-    "playwright-core": "^1.65.1",
+    "astro": "^7.5.2",
+    "playwright-core": "^1.66.1",
     "solid-js": "^1.9.19",
     "solid-markdown": "^2.1.1"
   },
   "devDependencies": {
-    "@iconify-json/tabler": "^1.2.48",
-    "@pandacss/dev": "^2.6.0",
+    "@iconify-json/tabler": "^1.2.53",
+    "@pandacss/dev": "^2.7.0",
     "@pandacss/preset-base": "^2.8.0",
     "@pandacss/preset-panda": "^2.8.0",
-    "@pandacss/vite": "^2.6.0",
+    "@pandacss/vite": "^2.7.0",
     "@types/node": "^26.6.12",
-    "unplugin-icons": "^24.0.0",
+    "unplugin-icons": "^24.0.1",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
     "vite-plus": "1.11.1"
   },
