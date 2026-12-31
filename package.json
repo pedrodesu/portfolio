@@ -24,7 +24,7 @@
   "dependencies": {
     "@ark-ui/solid": "^5.40.3",
     "@astrojs/solid-js": "^7.1.6",
-    "@astrojs/vercel": "^11.0.22",
+    "@astrojs/vercel": "^12.0.3",
     "@sparticuz/chromium": "^158.0.1",
     "@vercel/analytics": "^2.0.1",
     "astro": "^7.5.2",
